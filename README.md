@@ -122,8 +122,12 @@ I build AI products end to end: LLM agents, RAG pipelines and computer vision, w
 
 ---
 
-### 📈 Contribution Graph
+### 🐍 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KumarAnubhav64&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KumarAnubhav64/KumarAnubhav64/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KumarAnubhav64/KumarAnubhav64/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/KumarAnubhav64/KumarAnubhav64/output/github-snake.svg" alt="Contribution graph" />
+  </picture>
 </p>
